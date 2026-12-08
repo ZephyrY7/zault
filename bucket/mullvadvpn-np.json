@@ -1,12 +1,12 @@
 {
-    "version": "2026.6-beta1",
+    "version": "2026.7-beta1",
     "homepage": "https://mullvad.net/en/",
     "description": "The official desktop client for Mullvad VPN, a privacy-respecting VPN service.",
     "license": "GPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mullvad/mullvadvpn-app/releases/download/2026.6-beta1/MullvadVPN-2026.6-beta1.exe#/setup.exe",
-            "hash": "8d68392a33573db8324711fe568bb32616a7ece84346a8b36a4f2f1711523c24"
+            "url": "https://github.com/mullvad/mullvadvpn-app/releases/download/2026.7-beta1/MullvadVPN-2026.7-beta1.exe#/setup.exe",
+            "hash": "0f4b82d8f6f3554190366eff8cc06381f717c1d84827410a92549da8a68bcce4"
         }
     },
     "pre_install": [
